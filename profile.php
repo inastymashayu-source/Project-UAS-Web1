@@ -3,15 +3,15 @@ include 'koneksi.php';
 
 $id = 1; // contoh user login
 
-$query = mysqli_query($conn, "SELECT * FROM user WHERE id='$id'");
-$data = mysqli_fetch_assoc($query);
+$query = mysqli_query(mysql: $conn, query: "SELECT * FROM user WHERE id='$id'");
+$data = mysqli_fetch_assoc(result: $query);
 
 if (isset($_POST['update'])) {
     $nama  = $_POST['nama'];
     $email = $_POST['email'];
 
-    mysqli_query($conn, "UPDATE user SET nama='$nama', email='$email' WHERE id='$id'");
-    header("Location: profile.php");
+    mysqli_query(mysql: $conn, query: "UPDATE user SET nama='$nama', email='$email' WHERE id='$id'");
+    header(header: "Location: profile.php");
 }
 ?>
 

@@ -1,16 +1,17 @@
 <?php
-$host = "localhost"; // Alamat server database (biasanya localhost)
-$user  = "root";
-$password = "";      // Password untuk login (biasanya kosong untuk localhost)
-$dbname = "db_kasir"; // Nama database yang ingin diakses
+$host = "localhost";
+$user = "root";
+$password = "";
+$dbname = "db_kasir";
 
 // Membuat koneksi
-$conn = new mysqli($host, $user, $password, $dbname);
+$conn = new mysqli(hostname: $host, username: $user, password: $password, database: $dbname);
 
 // Mengecek koneksi
 if ($conn->connect_error) {
     die("Koneksi gagal: " . $conn->connect_error);
 }
 
-echo "Koneksi berhasil!";
+// Opsional: hapus baris ini jika sudah berhasil agar tidak muncul tulisan di atas web
+// echo "Koneksi berhasil!"; 
 ?>

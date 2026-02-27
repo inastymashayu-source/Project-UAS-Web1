@@ -1,7 +1,7 @@
 <?php
 session_start();
 if (!isset($_SESSION['email'])) {
-    header("Location: index2.php");
+    header(header: "Location: index2.php");
     exit;
 }
 ?>
@@ -107,7 +107,7 @@ if (!isset($_SESSION['email'])) {
         <h2>Dashboard</h2>
         <a href="dashboard2.php?page=home">Home</a>
         <a href="dashboard2.php?page=listproducts">List Produk</a>
-        <a href="dashboard2.php?page=custumer">Customer</a>
+        <a href="dashboard2.php?page=costumer">Costumer</a>
         <a href="dashboard2.php?page=transaksi">Transaksi</a>
         <a href="dashboard2.php?page=laporan">Laporan</a>
     </div>
@@ -131,6 +131,8 @@ if (!isset($_SESSION['email'])) {
         }
         ?>
     </div>
+
+   
  
  
     <script>
